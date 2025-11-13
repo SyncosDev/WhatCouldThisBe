@@ -91,3 +91,36 @@ body {
     font-size: 100px;
     font-weight: bold;
 }
+
+.StepByStep {
+
+    display: grid;
+    grid-template-areas: 
+    "leftTop top rightTop"
+    "leftBottom bottom rightBottom";
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 10px;
+
+}
+
+.StepByStep article {
+    background-color: rgb(200, 100, 100);
+
+    padding: 10px;
+}
+
+.FirstRow {
+
+    grid-area: leftTop;
+}
+
+.SecondRow {
+
+    grid-area: bottom;
+}
+
+.StepByStep article img {
+
+    max-width: 100%;
+}
